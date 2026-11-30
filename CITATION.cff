@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software or the paper it derives from, please cite both as below."
+type: software
+title: "ai-code-quality-auditor"
+abstract: "A vendor-agnostic instrument that measures code quality and governance behaviour of agentic AI coding tools: security-vulnerability density, cyclomatic complexity, code duplication, specification-hallucination count, and keystroke-correction frequency."
+authors:
+  - family-names: Uririe
+    given-names: "Orume Dominic"
+    alias: "Rume Dominic"
+repository-code: "https://github.com/dominicrume/ai-code-quality-auditor"
+url: "https://pypi.org/project/ai-code-quality-auditor/"
+license: MIT
+version: 0.6.12
+date-released: 2026-11-29
+preferred-citation:
+  type: article
+  title: "Specification Fidelity as a First-Class Governance Metric: A Pre-Registered, Blinded Cross-Vendor Audit of Agentic AI Coding Tools"
+  authors:
+    - family-names: Uririe
+      given-names: "Orume Dominic"
+  year: 2026
+  publisher:
+    name: Zenodo
+  notes: "Preprint, not peer reviewed. Derives from the author's MSc dissertation (Aston University, 2026)."
